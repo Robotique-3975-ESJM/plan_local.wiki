@@ -1,0 +1,68 @@
+Bienvenue sur la page Wiki du projet '''plan_local'''!
+
+__TOC__
+
+== Objectifs ==
+
+Les objectifs du projet sont les suivants:
+
+* Permettre de visualiser différentes options d'aménagement du local
+* Permettre d'initier les élèves à la modélisation 3D
+
+== Les outils logiciels == 
+
+Les sections suivantes présentent l'ensemble des outils logiciels nécessaires pour ce projet.
+
+=== SketchUp ===
+
+==== Installer SketchUp ====
+
+# Télécharger l'installeur de '''SketchUp Make''', la version gratuite de SketchUp (en date de 2016)
+#* http://www.sketchup.com/download?sketchup=make
+# Exécuter l'installeur et laisser les options par défaut
+
+=== Client Git ===
+
+Un client Git vous donne accès aux fichiers qui se trouvent dans un dépôt Git. Les fichiers peuvent être du code source, des modèles 3D, des planches LabView, etc. Les dépôts de l'équipe 3975 se trouvent ici:
+
+<blockquote>https://github.com/Robotique-3975-ESJM/plan_local</blockquote>
+
+Il existe [https://git-scm.com/download/gui/linux une panoplie de clients Git avec interface graphique] pour toutes les plate-formes (Windows, Linux, Mac), ici nous faisons mention de deux clients Git sous Windows:
+
+* '''Git for Windows''': client Git sur la ligne de commande
+* '''TortoiseGit ''': client Git avec interface graphique
+
+==== Installer "Git for Windows" ====
+
+Pour interagir avec un dépôt Git par la ligne de commande sous Windows:
+
+# Télécharger l'installeur de '''Git for Windows'''
+#* https://git-for-windows.github.io/
+# Exécuter l'installeur et laisser les options par défaut
+
+==== Installer TortoiseGit ====
+
+Pour interagir avec un dépôt Git en mode graphique sous Windows:
+
+# Télécharger l'installeur de '''TortoiseGit'''
+#* https://tortoisegit.org/download/
+# Exécuter l'installeur et laisser les options par défaut
+
+==== Utiliser Git avec TortoiseGit ====
+
+Voir la page de documentation suivantes:
+<blockquote>https://tortoisegit.org/docs/tortoisegit/</blockquote>
+
+==== Utiliser Git sur la ligne de commande ====
+
+Les commandes usuelles:
+
+* <tt>git clone</tt>
+* <tt>git pull</tt>
+* <tt>git status</tt>
+* <tt>git add</tt>
+* <tt>git commit</tt>
+* <tt>git push</tt>
+* <tt>git reset</tt>
+
+''{A développer...}''
