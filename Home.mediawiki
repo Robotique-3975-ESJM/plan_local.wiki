@@ -27,7 +27,7 @@ Voir [[Home#Utiliser SketchUp|ci-dessous]] sur l'utilisation de sketchUp.
 
 Un client Git vous donne accès aux fichiers qui se trouvent dans un dépôt Git. Les fichiers peuvent être du code source, des modèles 3D, des planches LabView, etc. Les dépôts de l'équipe 3975 se trouvent ici:
 
-  <tt>https://github.com/Robotique-3975-ESJM/plan_local</tt>
+  https://github.com/Robotique-3975-ESJM/plan_local
 
 Il existe [https://git-scm.com/download/gui/linux une panoplie de clients Git avec interface graphique] pour toutes les plate-formes (Windows, Linux, Mac), ici nous faisons mention de deux clients Git sous Windows:
 
@@ -65,7 +65,7 @@ Voir [[Home#Utiliser Git avec TortoiseGit|ci-dessous]] sur l'utilisation de Tort
 == Utiliser Git avec TortoiseGit ==
 
 Pour les sujets qui ne sont pas encore traités dans cette page Wiki, voici la documentation TortoiseGit:
-  <tt>https://tortoisegit.org/docs/tortoisegit/</tt>
+  https://tortoisegit.org/docs/tortoisegit/
 
 === Télécharger un projet sur son ordinateur (Git clone) ===
 
