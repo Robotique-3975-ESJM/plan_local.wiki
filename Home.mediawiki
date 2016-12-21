@@ -21,7 +21,7 @@ Les sections suivantes présentent l'ensemble des outils logiciels nécessaires 
 #* http://www.sketchup.com/download?sketchup=make
 # Exécuter l'installeur et laisser les options par défaut
 
-Voir [[Home#Utiliser SketchUp|ci-dessous]] sur l'utilisation de sketchUp.
+Voir [[Home#Utiliser_SketchUp|ci-dessous]] sur l'utilisation de sketchUp.
 
 === Client Git ===
 
@@ -41,18 +41,25 @@ Pour interagir avec un dépôt Git par la ligne de commande sous Windows:
 # Télécharger l'installeur de '''Git for Windows'''
 #* https://git-for-windows.github.io/
 # Exécuter l'installeur et laisser les options par défaut
+# Lorsque l'installation et terminer, configurer les paramètres de l'utilisateur:
+## Lancer l'applicaiton '''Git Bash'''
+## Taper les commandes suivantes:
+##* <tt>git config --global user.name {votre_nom}</tt>
+##* <tt>git config --global user.email {votre_email}</tt>
 
-Voir [[Home#Utiliser Git sur la ligne de commande|ci-dessous]] sur l'utilisation de Git sur la ligne de commande.
+
+Voir [[Home#Utiliser_Git_sur_la_ligne_de_commande|ci-dessous]] sur l'utilisation de Git sur la ligne de commande.
 
 ==== Installer TortoiseGit ====
 
 Pour interagir avec un dépôt Git en mode graphique sous Windows:
 
+# Compléter l'installation de '''Git for Windows''' ci-dessus
 # Télécharger l'installeur de '''TortoiseGit'''
 #* https://tortoisegit.org/download/
 # Exécuter l'installeur et laisser les options par défaut
 
-Voir [[Home#Utiliser Git avec TortoiseGit|ci-dessous]] sur l'utilisation de TortoiseGit.
+Voir [[Home#Utiliser_Git_avec_TortoiseGit|ci-dessous]] sur l'utilisation de TortoiseGit.
 
 == Utiliser SketchUp ==
 
