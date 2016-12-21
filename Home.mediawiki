@@ -69,7 +69,7 @@ Pour les sujets qui ne sont pas encore traités dans cette page Wiki, voici la d
 
 === Télécharger un projet sur son ordinateur (Git clone) ===
 
-* S'assurer d'avoir accès nécessaire au dépôt cible
+* S'assurer d'avoir l'accès nécessaire au dépôt cible
 * Dans Windows Explorer, naviguer dans un répertoire de travail.
 * Clique-droit sur le dossier et choisir Git clone...
 * Entrer le lien vers le dépôt:
