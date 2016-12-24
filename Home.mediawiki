@@ -93,5 +93,13 @@ Les commandes usuelles:
 * <tt>git commit</tt>
 * <tt>git push</tt>
 * <tt>git reset</tt>
+* <tt>git branch</tt>
+* <tt>git checkout</tt>
+
+Liens utiles:
+* <tt>git-scm.com</tt>
+** [https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository 2.1 Git Basics - Getting a Git Repository]
+** [https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository 2.2 Git Basics - Recording Changes to the Repository]
+** [https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging 3.2 Git Branching - Basic Branching and Merging]
 
 ''{A développer...}''
